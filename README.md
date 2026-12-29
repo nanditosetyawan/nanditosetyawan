@@ -93,7 +93,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-nanditosetyawan-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/nanditosetyawan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://id.linkedin.com/in/sultannang-nandito-setiyawan)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://instagram.com/nditosetyawan)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://instagram.com)
 [![Email](https://img.shields.io/badge/Email-Signal_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:124240083@student.upnyk.ac.id)
 
 </div>
